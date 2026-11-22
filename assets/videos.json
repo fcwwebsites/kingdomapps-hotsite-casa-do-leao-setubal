@@ -2,6 +2,12 @@
   "channel_id": "UC-W2RjIEWczh8-yHcGxG-Ug",
   "videos": [
     {
+      "id": "kW9O4rUT0bY",
+      "title": "CULTO DE CELEBRAÇÃO - 22/11/2026",
+      "date": "2026-11-22T13:56:33+00:00",
+      "thumb": "https://i4.ytimg.com/vi/kW9O4rUT0bY/hqdefault.jpg"
+    },
+    {
       "id": "f2FaNurT9mc",
       "title": "CULTO DE CELEBRAÇÃO - 15/11/2026",
       "date": "2026-11-15T15:08:30+00:00",
@@ -30,12 +36,6 @@
       "title": "CULTO DE CELEBRAÇÃO - 18/10/2026",
       "date": "2026-10-18T23:44:59+00:00",
       "thumb": "https://i4.ytimg.com/vi/O6RCu_v8ht4/hqdefault.jpg"
-    },
-    {
-      "id": "YKqXrQ2ZTCM",
-      "title": "CULTO DE CELEBRAÇÃO - 11/10/2026",
-      "date": "2026-10-12T00:18:42+00:00",
-      "thumb": "https://i2.ytimg.com/vi/YKqXrQ2ZTCM/hqdefault.jpg"
     }
   ]
 }
