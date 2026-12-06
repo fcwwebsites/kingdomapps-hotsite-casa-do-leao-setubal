@@ -2,6 +2,18 @@
   "channel_id": "UC-W2RjIEWczh8-yHcGxG-Ug",
   "videos": [
     {
+      "id": "mVs-XP43x7k",
+      "title": "CULTO DE SANTA CEIA - 06/12/2026",
+      "date": "2026-12-06T13:12:32+00:00",
+      "thumb": "https://i2.ytimg.com/vi/mVs-XP43x7k/hqdefault.jpg"
+    },
+    {
+      "id": "cqilbgm73O8",
+      "title": "CULTO DE BATISMO - 06/12/2026",
+      "date": "2026-12-06T15:38:16+00:00",
+      "thumb": "https://i4.ytimg.com/vi/cqilbgm73O8/hqdefault.jpg"
+    },
+    {
       "id": "tfDhFvOF1Gc",
       "title": "CULTO DE CELEBRAÇÃO - 29/11/2026",
       "date": "2026-11-29T13:02:28+00:00",
@@ -24,18 +36,6 @@
       "title": "CULTO DE CELEBRAÇÃO - 08/11/2026",
       "date": "2026-11-08T15:19:07+00:00",
       "thumb": "https://i3.ytimg.com/vi/fIBHMMp7gyo/hqdefault.jpg"
-    },
-    {
-      "id": "tEyuPtv_rn4",
-      "title": "CULTO DE SANTA CEIA - 01/11/2026",
-      "date": "2026-11-01T14:11:04+00:00",
-      "thumb": "https://i1.ytimg.com/vi/tEyuPtv_rn4/hqdefault.jpg"
-    },
-    {
-      "id": "TCDNwkVxEmc",
-      "title": "CULTO DE CELEBRAÇÃO - 25/10/2026",
-      "date": "2026-10-25T15:40:01+00:00",
-      "thumb": "https://i1.ytimg.com/vi/TCDNwkVxEmc/hqdefault.jpg"
     }
   ]
 }
